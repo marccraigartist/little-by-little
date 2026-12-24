@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Little by Little pairs an original recovery quote with a black-and-white comic for every day of the year. Meet Pip and Dot on their daily adventures.">
+<title>Little by Little · Daily recovery quotes</title>
+<link rel="icon" href="sun.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Fraunces_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="main.css">
+<script defer src="year.js"></script>
+<script defer src="drawings.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M20.9 5.9c-2.4-2.8-6.7-2.4-8.9.5-2.2-2.9-6.5-3.3-8.9-.5C-.8 10.8 4.5 16.1 12 21c7.5-4.9 12.8-10.2 8.9-15.1Z"/></symbol>
+<symbol id="share" viewBox="0 0 24 24"><path d="M8 9h-2a2 2 0 0 0-2 2v8.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V11a2 2 0 0 0-2-2h-2M12 14V2m-4.3 4.3L12 2l4.3 4.3"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="2.8" y="4.6" width="18.4" height="16.6" rx="3"/><path d="M7.6 2.5v4m8.8-4v4M3.2 9.5h17.6"/><path stroke-width="2.4" d="M8.1 13.4h.01m3.9 0h.01m3.9 0h.01m-7.82 3.9h.01m3.9 0h.01"/></symbol>
+<symbol id="about" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M11 11h1v5m-1.2 0h2.5"/><path stroke-width="2.7" d="M12 7.4v.01"/></symbol>
+<symbol id="dice" viewBox="0 0 24 24"><g transform="rotate(-13 12 12)"><rect x="3.3" y="3.3" rx="4.1" width="17.4" height="17.4"/><path d="M8.2 8.2h.01m7.6 0h.01M12 12h.01m-3.81 3.8h.01m7.6 0h.01" stroke-width="2.8"/></g></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 4.5A1.5 1.5 0 0 0 14.5 3H5a2 2 0 0 0-2 2v9.5A1.5 1.5 0 0 0 4.5 16"/></symbol>
+<symbol id="downloadIcon" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 16v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6m0 9h2a2 2 0 0 0 2-2v-5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2m0-4h12v7H6z"/></symbol>
+<symbol id="rays" viewBox="0 0 32 30"><path d="M26.6 8.3 16.9 2.9M21.3 15.8 4.4 14.4m20.4 8.1-10.2 4.3" stroke-width="3.2"/></symbol>
+</defs>
+</svg>
+<header>
+  <div class="mast">
+    <button id="home" aria-label="Little by Little, return to today"><img src="sun.svg" alt=""><span>Little by Little</span></button>
+    <nav aria-label="Explore">
+      <button id="dates" aria-label="Calendar" aria-haspopup="dialog"><svg><use href="#calendar"/></svg><span>Calendar</span></button>
+      <button id="favourites" aria-label="Saved quotes" aria-haspopup="dialog"><svg><use href="#heart"/></svg><span>Saved</span></button>
+      <button id="info" aria-label="About and support" aria-haspopup="dialog"><svg><use href="#about"/></svg><span>About</span></button>
+    </nav>
+  </div>
+</header>
+<main>
+  <h1 class="sr">Daily inspiration for addiction recovery</h1>
+  <section class="daily" aria-label="Daily recovery quote">
+    <div class="date-wrap">
+      <button id="date" aria-haspopup="dialog"><svg><use href="#rays"/></svg><time id="stamp"></time><svg><use href="#rays"/></svg></button>
+    </div>
+    <div class="comic">
+      <button id="previous" class="turn" aria-label="Previous day" title="Previous day"><svg><use href="#left"/></svg></button>
+      <div class="picture" id="picture"></div>
+      <button id="next" class="turn" aria-label="Next day" title="Next day"><svg><use href="#right"/></svg></button>
+    </div>
+    <div class="reading" aria-live="polite" aria-atomic="true"><span class="sr" id="dayName"></span><blockquote id="quote"></blockquote></div>
+    <div class="actions">
+      <button id="random" class="pill primary"><svg><use href="#dice"/></svg>Surprise me</button>
+      <button id="keep" class="pill" aria-pressed="false"><svg><use href="#heart"/></svg><span>Save</span></button>
+      <button id="send" class="pill" aria-haspopup="dialog"><svg><use href="#share"/></svg>Share</button>
+    </div>
+    <div id="return"><button id="today" hidden>Back to today</button></div>
+  </section>
+</main>
+<footer><span>Daily inspiration for recovery</span></footer>
+
+<dialog id="picker" aria-labelledby="pickTitle">
+ <div class="modalhead"><h2 id="pickTitle">Calendar</h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div class="monthbar">
+   <button class="mini" id="monthBack" aria-label="Previous month"><svg><use href="#left"/></svg></button>
+   <div class="chooser"><select id="month" aria-label="Month"></select><svg><use href="#right"/></svg></div>
+   <button class="mini" id="monthNext" aria-label="Next month"><svg><use href="#right"/></svg></button>
+ </div>
+ <div class="weeks" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
+ <div id="days"></div>
+ <button id="pickToday" class="pill primary">Today’s quote</button>
+</dialog>
+<dialog id="saved" aria-labelledby="savedTitle">
+ <div class="modalhead"><h2 id="savedTitle">Saved quotes</h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div id="empty"><svg><use href="#heart"/></svg><h3>Keep a few words close.</h3><p>Tap the heart on a quote to find it here again.</p></div>
+ <div id="saves"></div>
+ <p id="local" class="note"></p>
+</dialog>
+<dialog id="aboutUs" aria-labelledby="aboutTitle">
+ <div class="modalhead"><h2 id="aboutTitle">Little by Little</h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div id="friends"></div>
+ <p>Meet Pip, the dog, and Dot, the bird. They take turns looking out for each other. Some days they climb a hill. Some days they just put the kettle on.</p>
+ <p>There’s an original quote and a new comic for every day of the year, for anyone finding their way through addiction recovery. Use the calendar to explore, or tap the sun to come back to today.</p>
+ <h3>Where the ideas come from</h3>
+ <p>The words are written for this collection. The first-person lines are imagined voices. These groups haven’t endorsed the project.</p>
+ <ul>
+  <li><a href="https://www.aa.org/the-twelve-steps" target="_blank" rel="noopener noreferrer">The Twelve Steps of Alcoholics Anonymous</a> inspired reflections on honesty, making amends and helping each other.</li>
+  <li><a href="https://smartrecovery.org.uk/about/smart-programmes" target="_blank" rel="noopener noreferrer">UK SMART Recovery</a> informed the pieces about cravings, choices and everyday routines.</li>
+  <li><a href="https://recoverydharma.org/resources/meditations/compassion-meditation/" target="_blank" rel="noopener noreferrer">Recovery Dharma</a> inspired moments of stillness and kindness towards yourself.</li>
+ </ul>
+ <h3>Looking for support?</h3>
+ <p>These are daily reflections. For advice about your own care, speak to a health professional. You can also explore <a href="https://www.nhs.uk/live-well/addiction-support/" target="_blank" rel="noopener noreferrer">NHS addiction support</a>.</p>
+</dialog>
+<dialog id="sharing" aria-labelledby="shareTitle">
+ <div class="modalhead"><h2 id="shareTitle">Share this quote</h2><button class="close" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+ <div id="preview"></div>
+ <p class="note" id="hint">You can also press and hold the picture to save it.</p>
+ <div class="options">
+   <button id="sendImage" hidden><svg><use href="#share"/></svg>Share image</button>
+   <a id="download"><svg><use href="#downloadIcon"/></svg>Save image</a>
+   <button id="copyText"><svg><use href="#copy"/></svg>Copy quote</button>
+   <button id="paper"><svg><use href="#print"/></svg>Print A4</button>
+ </div>
+ <div id="copyFallback" hidden><label for="plainText">Select and copy the quote</label><textarea rows="3" id="plainText" readonly></textarea></div>
+ <div class="note" role="status" id="feedback"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<noscript>Switch on JavaScript to browse the illustrated year.</noscript>
+</body>
+</html>
