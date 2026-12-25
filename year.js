@@ -13,9 +13,9 @@ const YEAR = {
  ],
  "01-03": [
   "You can come back to recovery exactly as you are this morning.",
-  11,
-  6,
-  "Dot greets Pip in pyjamas."
+  34,
+  4,
+  "Dot greets Pip at the door in his spotty pyjamas."
  ],
  "01-04": [
   "I’d forgotten I could make myself laugh.",
@@ -55,9 +55,9 @@ const YEAR = {
  ],
  "01-10": [
   "There’s a lot of room in my head when I stop keeping score.",
-  29,
-  6,
-  "The two put away a game of draughts."
+  34,
+  0,
+  "Pip and Dot kick a football about in a field."
  ],
  "01-11": [
   "You can tend a whole garden one small patch at a time.",
@@ -78,7 +78,7 @@ const YEAR = {
   "Pip offers Dot a handkerchief."
  ],
  "01-14": [
-  "I used to dread the weekend. Today I’m taking Friday on its own.",
+  "I used to dread the weekend. Now I plan one Friday evening at a time.",
   26,
   7,
   "Pip looks at a single calendar page."
@@ -90,7 +90,7 @@ const YEAR = {
   "The friends start a jigsaw puzzle."
  ],
  "01-16": [
-  "I’m proud of every quiet choice that brought me here.",
+  "Caring about someone doesn’t mean I have to stay up worrying all night.",
   30,
   1,
   "Pip holds a heart proudly."
@@ -103,9 +103,9 @@ const YEAR = {
  ],
  "01-18": [
   "Today I accepted a hug without first explaining why I needed one.",
-  2,
-  0,
-  "Pip and Dot hug in a meadow."
+  32,
+  4,
+  "Pip gives Dot a hug in the meadow."
  ],
  "01-19": [
   "The gap between a thought and my reply is getting a little wider.",
@@ -121,9 +121,9 @@ const YEAR = {
  ],
  "01-21": [
   "I can offer an apology. The reply belongs to someone else.",
-  28,
-  6,
-  "Pip slides a note under the door."
+  32,
+  3,
+  "Pip brings a letter to the postbox where Dot is perched."
  ],
  "01-22": [
   "I came back because someone remembered how I took my tea.",
@@ -146,8 +146,8 @@ const YEAR = {
  "01-25": [
   "A promise small enough to keep is a fine place to start.",
   10,
-  3,
-  "Pip ties a bow around one finger."
+  0,
+  "Pip and Dot build a tower one block at a time."
  ],
  "01-26": [
   "My friend knows which family dinners call for a rescue text.",
@@ -157,9 +157,9 @@ const YEAR = {
  ],
  "01-27": [
   "Some days my recovery plan begins with ‘Fancy a walk?’",
-  7,
-  2,
-  "Pip offers Dot a walking stick."
+  32,
+  0,
+  "Pip and Dot walk through a wood past a pair of acorns."
  ],
  "01-28": [
   "Tonight I’m going home while I’m still having a nice time.",
@@ -181,9 +181,9 @@ const YEAR = {
  ],
  "01-31": [
   "Keeping my stories straight used to be a full-time job.",
-  9,
-  5,
-  "Pip gets tangled in the telephone cable."
+  32,
+  7,
+  "Pip is tangled in wool while Dot balances on another ball of yarn."
  ],
  "02-01": [
   "There’s courage in saying ‘I need a different kind of help.’",
@@ -192,7 +192,7 @@ const YEAR = {
   "The friends fit two puzzle pieces together."
  ],
  "02-02": [
-  "I found a minute of peace between two stops on the bus.",
+  "The bus was late. For once, I enjoyed the wait.",
   15,
   12,
   "The friends wait at a bus stop."
@@ -259,9 +259,9 @@ const YEAR = {
  ],
  "02-13": [
   "I’ve put ‘one day at a time’ into practice. So far, it’s breakfast.",
-  26,
-  11,
-  "Pip and Dot dip toast into eggs."
+  34,
+  5,
+  "Pip holds a slice of toast as Dot joins him for breakfast."
  ],
  "02-14": [
   "What if I spoke to myself like somebody I hoped would stay?",
@@ -270,7 +270,7 @@ const YEAR = {
   "Pip entertains Dot with a hand puppet."
  ],
  "02-15": [
-  "I bought a ticket for next spring. That felt enormous.",
+  "This time my betting money bought a train ride to the seaside.",
   24,
   0,
   "Pip waits with Dot at the railway station."
@@ -294,25 +294,25 @@ const YEAR = {
   "Pip plays guitar and Dot sings."
  ],
  "02-19": [
-  "There’s room in recovery for a thoroughly rotten day.",
+  "A thoroughly rotten day can still be a day in recovery.",
   2,
   6,
   "Pip and Dot share a spotted umbrella."
  ],
  "02-20": [
-  "Today I’m travelling a little lighter. I told someone the truth.",
+  "It’s quite a view from the bit I nearly gave up on.",
   29,
   3,
   "The friends walk a mountain trail."
  ],
  "02-21": [
   "The bravest text I ever sent was three words. ‘Are you awake?’",
-  7,
-  0,
-  "Pip sends a bedtime text as Dot perches on the phone."
+  32,
+  2,
+  "Pip texts in bed by moonlight. Dot perches on the lamp."
  ],
  "02-22": [
-  "I’m learning to measure distance in promises kept.",
+  "I’m putting the tape measure away. Your recovery is yours.",
   25,
   11,
   "The friends stretch out a long tape measure."
@@ -354,10 +354,10 @@ const YEAR = {
   "Pip sniffs the wet path while Dot splashes."
  ],
  "02-29": [
-  "Who knew there was still a cartwheel in me?",
-  20,
-  9,
-  "Pip tries a cartwheel."
+  "Somewhere under all that worry, I found my silly side.",
+  31,
+  1,
+  "Pip and Dot leap into the air together in a meadow."
  ],
  "03-01": [
   "Today I caught an urge trying to pass itself off as a brilliant idea.",
@@ -372,7 +372,7 @@ const YEAR = {
   "Dot pops out of an enormous mug."
  ],
  "03-03": [
-  "Respecting someone’s wish for space can be an act of repair.",
+  "I took up knitting to keep my hands busy. Anyone need a very long scarf?",
   10,
   11,
   "Pip knits outside a birdhouse."
@@ -384,7 +384,7 @@ const YEAR = {
   "Pip peels an orange."
  ],
  "03-05": [
-  "Other people’s expectations were taking up a lot of room in my bag.",
+  "I unpacked a whole bag of other people’s expectations.",
   29,
   12,
   "A bag full of bowler hats spills open."
@@ -414,10 +414,10 @@ const YEAR = {
   "Pip and Dot keep pace with a tortoise."
  ],
  "03-10": [
-  "A quiet morning used to seem impossible. Here’s one now.",
-  21,
-  13,
-  "Pip and Dot draw the curtains at sunrise."
+  "I walked past this garden for years. Today I stopped to smell it.",
+  4,
+  4,
+  "Pip and Dot pause to smell a flower while a bee buzzes overhead."
  ],
  "03-11": [
   "All the time I’ve got to be brave in is this minute.",
@@ -457,9 +457,9 @@ const YEAR = {
  ],
  "03-17": [
   "I’m getting better at letting a good day have a messy bit.",
-  18,
-  12,
-  "Pip and Dot relax in heaps of laundry."
+  33,
+  6,
+  "Pip wears a sock on one ear in a laundry basket while Dot stands on a stack of towels."
  ],
  "03-18": [
   "A day nobody else noticed might be one you remember for years.",
@@ -468,7 +468,7 @@ const YEAR = {
   "Pip and Dot watch a single firefly."
  ],
  "03-19": [
-  "I can offer my experience and leave the choice with you.",
+  "Take what fits from my story. I tried on a few ideas myself.",
   12,
   1,
   "Pip offers Dot a choice of hats."
@@ -486,7 +486,7 @@ const YEAR = {
   "Pip sets down a huge rucksack with Dot by the trail."
  ],
  "03-22": [
-  "I get to decide how much of my recovery story to share.",
+  "My past comes with me. It doesn’t have to do all the talking.",
   23,
   7,
   "The friends close a bulging satchel."
@@ -522,10 +522,10 @@ const YEAR = {
   "Pip and Dot laugh beneath dripping socks."
  ],
  "03-28": [
-  "The first time I laughed in recovery, half the room joined in.",
-  8,
+  "My first big laugh in recovery set half the room off.",
+  31,
   7,
-  "Pip and Dot roll about laughing."
+  "Pip clutches his tummy as the two friends laugh together."
  ],
  "03-29": [
   "This morning I remembered how much I once wanted an ordinary morning.",
@@ -535,9 +535,9 @@ const YEAR = {
  ],
  "03-30": [
   "I can listen to the hurt without rushing to explain myself.",
-  10,
-  8,
-  "Pip takes off a pair of headphones."
+  31,
+  2,
+  "Pip sits quietly on a cushion and listens to Dot sing."
  ],
  "03-31": [
   "Some days acceptance starts with a very long sigh.",
@@ -558,7 +558,7 @@ const YEAR = {
   "The two look at their toes in the grass."
  ],
  "04-03": [
-  "I know more about getting back up than I did last time.",
+  "The friend who helped me up has seen the ice from here too.",
   27,
   4,
   "Dot helps Pip up on the ice."
@@ -576,7 +576,7 @@ const YEAR = {
   "Pip brings Dot a spare scarf."
  ],
  "04-06": [
-  "Some evenings my favourite person to keep a promise to is me.",
+  "I’ve discovered a night out can involve owls.",
   3,
   3,
   "The two friends share a tent under the stars."
@@ -601,9 +601,9 @@ const YEAR = {
  ],
  "04-10": [
   "I’m allowed a slow morning even when yesterday went well.",
-  18,
-  9,
-  "Pip yawns on the balcony."
+  33,
+  4,
+  "Pip in a spotty dressing gown holds a mug as Dot sings at sunrise."
  ],
  "04-11": [
   "A moment of choice is a little freedom returning.",
@@ -636,7 +636,7 @@ const YEAR = {
   "Pip and Dot hold an enormous mug."
  ],
  "04-16": [
-  "I gave myself the afternoon off from being a project.",
+  "I’m taking the afternoon off from being a project.",
   11,
   7,
   "The two lounge on beanbags with books."
@@ -648,7 +648,7 @@ const YEAR = {
   "The friends walk past a fallen milestone."
  ],
  "04-18": [
-  "There’s a person underneath all that effort who deserves a little tenderness.",
+  "My shoulders are slowly getting the message that we’re safe here.",
   23,
   8,
   "Dot gives Pip a back rub."
@@ -660,7 +660,7 @@ const YEAR = {
   "Pip and Dot shake hands."
  ],
  "04-20": [
-  "I’m leaving a little space in my plans for a lovely surprise.",
+  "I asked for a bit of help. A whole person turned up.",
   24,
   8,
   "Dot pops out of a gift box."
@@ -774,7 +774,7 @@ const YEAR = {
   "Pip and Dot study a very long scroll."
  ],
  "05-09": [
-  "I used to dread mornings. Today I caught the sky showing off.",
+  "One unexpected perk of an early night is catching the sky showing off.",
   21,
   3,
   "The friends watch sunrise from a rooftop."
@@ -787,9 +787,9 @@ const YEAR = {
  ],
  "05-11": [
   "Even on the days I do very little, I’m worth looking after.",
-  18,
-  13,
-  "Both soak their feet."
+  33,
+  7,
+  "Pip soaks his feet while Dot flutters among the bubbles."
  ],
  "05-12": [
   "I have room for help now I’ve put down the act.",
@@ -810,7 +810,7 @@ const YEAR = {
   "Pip and Dot make a daisy chain."
  ],
  "05-15": [
-  "I can’t choose the wind. I can ask for a hand with the sail.",
+  "I can’t choose the wind. I can get a hand with the sail.",
   6,
   1,
   "Pip and Dot sail together."
@@ -840,7 +840,7 @@ const YEAR = {
   "A blank page awaits Pip and Dot."
  ],
  "05-20": [
-  "I remember my first meeting every time I welcome someone to theirs.",
+  "Getting a key to the meeting room felt like being trusted again.",
   12,
   3,
   "Pip welcomes Dot to a little shed."
@@ -858,7 +858,7 @@ const YEAR = {
   "Pip and Dot give each other a high five."
  ],
  "05-23": [
-  "You’re allowed to feel proud of something nobody else saw.",
+  "I’ve retired from the competition to look like I’m coping.",
   11,
   11,
   "Pip holds a flower trophy."
@@ -888,7 +888,7 @@ const YEAR = {
   "The two use walkie-talkies."
  ],
  "05-28": [
-  "Some days, simply remembering to water the seeds is progress.",
+  "I’m saving the good bits of today for the next time hope runs low.",
   19,
   2,
   "The friends collect rain in a watering can."
@@ -906,16 +906,16 @@ const YEAR = {
   "Pip opens a box and a flurry of butterflies escapes."
  ],
  "05-31": [
-  "I can take care of my side of the conversation.",
+  "We disagreed. Then we made lunch. I’m still getting used to that.",
   28,
   3,
   "Pip and Dot chat at an open window."
  ],
  "06-01": [
   "A quiet evening can be a perfectly good way to celebrate.",
-  18,
-  7,
-  "Pip and Dot read by candlelight."
+  33,
+  3,
+  "Pip reads by candlelight as Dot perches on the armchair."
  ],
  "06-02": [
   "One small pleasure of recovery is remembering the end of the film.",
@@ -936,13 +936,13 @@ const YEAR = {
   "Pip knits beside a ringing phone."
  ],
  "06-05": [
-  "What a relief to discover I can change my mind about my future.",
+  "I’m allowed to change my mind about my future. Again.",
   24,
   11,
   "Pip spins a globe with Dot."
  ],
  "06-06": [
-  "You can ask for a hand while you’re still on your feet.",
+  "When I got stuck, the friend I’d helped last week came running.",
   7,
   1,
   "Dot helps Pip out of a ditch."
@@ -972,7 +972,7 @@ const YEAR = {
   "The friends make a promise by the water."
  ],
  "06-11": [
-  "My next step can be as small as a phone call.",
+  "We talked about the football until I could say why I’d rung.",
   25,
   7,
   "Pip takes a phone call on the stairs."
@@ -1020,7 +1020,7 @@ const YEAR = {
   "Dot sits close as Pip picks up the phone."
  ],
  "06-19": [
-  "I keep watering the patch where I planted my courage.",
+  "What I practise on the easy days is there for me on the hard ones.",
   4,
   0,
   "Pip waters a sprout beside Dot."
@@ -1038,16 +1038,16 @@ const YEAR = {
   "Pip and Dot bask on a sunny rock."
  ],
  "06-22": [
-  "I’m learning what makes me laugh now. So far, mostly puns.",
+  "My sense of humour survived. So did my terrible puns.",
   20,
   5,
   "Dot wears a clown nose."
  ],
  "06-23": [
-  "I can walk beside someone without deciding where they ought to go.",
-  12,
-  11,
-  "Pip and Dot leave footprints on the beach."
+  "An hour into our walk, we were still talking about shells. What a luxury.",
+  34,
+  3,
+  "Pip and Dot stroll along a beach past a starfish."
  ],
  "06-24": [
   "A bit of anger can show me where I’ve been hurt.",
@@ -1062,13 +1062,13 @@ const YEAR = {
   "The friends cheer as a wave breaks near the pier."
  ],
  "06-26": [
-  "I’m rebuilding trust in the small print of ordinary days.",
+  "Trust is built from both ends. I can only work on mine.",
   1,
   7,
   "Pip and Dot build a little bridge."
  ],
  "06-27": [
-  "In early recovery, hope was making plans for Saturday morning.",
+  "I met my new running partner in a room full of folding chairs.",
   24,
   3,
   "The pair prepare for a morning run."
@@ -1110,10 +1110,10 @@ const YEAR = {
   "Pip unlocks the door with a huge key."
  ],
  "07-04": [
-  "The kettle gets three minutes of my full attention this morning.",
-  15,
-  2,
-  "Pip watches a timer beside the kettle."
+  "I’m practising the art of breathing out slowly. My teacher is a bubble.",
+  34,
+  7,
+  "Pip reaches up to Dot, who is balancing on a giant soap bubble."
  ],
  "07-05": [
   "For now, I’m making plans as far ahead as lunch.",
@@ -1135,9 +1135,9 @@ const YEAR = {
  ],
  "07-08": [
   "Today’s best effort comes with quite a few yawns.",
-  18,
-  10,
-  "The two yawn in bed."
+  33,
+  5,
+  "Pip yawns and stretches in bed. Dot chirps from the bedpost."
  ],
  "07-09": [
   "Some friendships begin with two people stacking chairs in silence.",
@@ -1146,7 +1146,7 @@ const YEAR = {
   "Dot sits atop a stack of folding stools carried by Pip."
  ],
  "07-10": [
-  "I’m learning which invitations need a plan for getting home.",
+  "For some invitations, my first question is ‘How will I get home?’",
   17,
   4,
   "Pip hails a taxi."
@@ -1158,7 +1158,7 @@ const YEAR = {
   "Pip posts a letter."
  ],
  "07-12": [
-  "I’m taking a bow for the days I turned up and tried.",
+  "I told my story without trying to win the room. That felt good.",
   30,
   14,
   "The friends take a bow as stars fall on the stage."
@@ -1171,9 +1171,9 @@ const YEAR = {
  ],
  "07-14": [
   "The first person I told about my addiction was me.",
-  9,
-  8,
-  "Pip looks into a pond."
+  31,
+  6,
+  "Dot watches as Pip meets his own gaze in a mirror."
  ],
  "07-15": [
   "The best bit of today was hearing someone say my name with delight.",
@@ -1183,9 +1183,9 @@ const YEAR = {
  ],
  "07-16": [
   "I’m learning to make peace with the parts I can’t hurry.",
-  6,
-  2,
-  "The friends fly a kite in a field."
+  19,
+  3,
+  "Pip and Dot watch a row of flowers at different stages of bloom."
  ],
  "07-17": [
   "Friday nights have a new rhythm. Chop onions, ring a friend, make curry.",
@@ -1201,9 +1201,9 @@ const YEAR = {
  ],
  "07-19": [
   "I can give myself a break before I reach breaking point.",
-  18,
-  6,
-  "The friends take a snack break on a log."
+  33,
+  2,
+  "Pip and Dot take a sandwich break on a log."
  ],
  "07-20": [
   "There’s a lot going on under the quiet bits of recovery.",
@@ -1224,7 +1224,7 @@ const YEAR = {
   "Dot reads Pip a story by the campfire."
  ],
  "07-23": [
-  "Some of my favourite firsts have happened in recovery.",
+  "My first holiday in recovery started with a day trip.",
   5,
   3,
   "Pip and Dot open a door to the sunny hills."
@@ -1260,7 +1260,7 @@ const YEAR = {
   "The pair take a spiral slide."
  ],
  "07-29": [
-  "Breakfast is a lovely place to practise keeping a promise to yourself.",
+  "The best thing I’ve learnt to make for two is time.",
   22,
   7,
   "The two have breakfast in bed."
@@ -1308,7 +1308,7 @@ const YEAR = {
   "The two mend a cracked flowerpot."
  ],
  "08-06": [
-  "The tide turns by inches. I can give myself a minute.",
+  "The tide turns by inches. There’s no hurry.",
   13,
   3,
   "Dot and Pip explore rock pools."
@@ -1320,7 +1320,7 @@ const YEAR = {
   "The friends try skipping."
  ],
  "08-08": [
-  "You can take responsibility and leave the other person time to think.",
+  "A gift can say ‘I love you’. An apology needs words of its own.",
   10,
   5,
   "Dot ponders a present."
@@ -1332,7 +1332,7 @@ const YEAR = {
   "Pip and Dot put up a signpost."
  ],
  "08-10": [
-  "You get to choose who hears the tender bits.",
+  "There are things I love about myself that I’d almost forgotten.",
   9,
   4,
   "Pip opens a treasure chest for Dot."
@@ -1368,7 +1368,7 @@ const YEAR = {
   "Dot offers Pip a sandwich."
  ],
  "08-16": [
-  "I’m counting the days I turned up scared, too.",
+  "On blustery days I borrow a little of my friend’s stubbornness.",
   25,
   14,
   "The pair walk in the wind with scarves flying."
@@ -1410,19 +1410,19 @@ const YEAR = {
   "Pip fixes the kettle with a spanner."
  ],
  "08-23": [
-  "I’m learning to let a kind word land before I brush it away.",
+  "One kind word from years ago still turns up when I need it.",
   29,
   9,
   "Dot drops a feather into Pip’s paw."
  ],
  "08-24": [
-  "I can be grateful for the sunshine and still have a difficult day.",
+  "Sometimes, halfway through a hard day, the light changes.",
   21,
   8,
   "The two sit in sunshine and rain."
  ],
  "08-25": [
-  "Leaving early can be the part of the party I’m proudest of.",
+  "I practised my goodbye before the party. It came out just right.",
   16,
   2,
   "Pip waves goodbye at a party."
@@ -1440,7 +1440,7 @@ const YEAR = {
   "Dot ticks off a day on a calendar."
  ],
  "08-28": [
-  "Right here, right now, I can hear the blackbird finishing its song.",
+  "Right now, my only appointment is with the bird singing in the garden.",
   15,
   14,
   "Dot sings to Pip from a branch."
@@ -1452,7 +1452,7 @@ const YEAR = {
   "Pip reaches out from a folding chair to Dot."
  ],
  "08-30": [
-  "Listening is something I can do on days I’ve got no answers.",
+  "On days I’ve got no answers, I’ve still got two good ears.",
   12,
   8,
   "Pip listens to Dot’s flower trumpet."
@@ -1500,7 +1500,7 @@ const YEAR = {
   "A crooked tree reaches for the sun."
  ],
  "09-07": [
-  "I’m scrapping a few unkind names I used to call myself.",
+  "I’m scrapping a few unkind names I once called myself.",
   29,
   10,
   "Pip and Dot crumple a piece of paper."
@@ -1512,13 +1512,13 @@ const YEAR = {
   "The two study an hourglass by the sea."
  ],
  "09-09": [
-  "Even a little step takes you somewhere you haven’t stood before.",
+  "If I followed your footsteps exactly, I’d miss the fun of making mine.",
   25,
   0,
   "The friends compare paw prints and bird tracks in snow."
  ],
  "09-10": [
-  "I like the sound of my own laugh coming back.",
+  "I went along for the music. I stayed for the people.",
   20,
   11,
   "Pip sings and Dot plays a drum."
@@ -1536,7 +1536,7 @@ const YEAR = {
   "A panting Pip reaches an empty seat."
  ],
  "09-13": [
-  "There’s a quiet triumph in coming home when you said you would.",
+  "It feels good to be expected home.",
   30,
   11,
   "Pip walks home to Dot at sunset."
@@ -1555,9 +1555,9 @@ const YEAR = {
  ],
  "09-16": [
   "Even in a busy meeting, I can feel the chair beneath me.",
-  15,
-  11,
-  "Pip relaxes with Dot on the back of a chair."
+  31,
+  4,
+  "Pip rests both feet on the floor and listens to Dot singing from a stool."
  ],
  "09-17": [
   "My plans for controlling the entire universe have been put on hold.",
@@ -1572,7 +1572,7 @@ const YEAR = {
   "Pip takes a coat off a peg."
  ],
  "09-19": [
-  "It was easier to come back once I let someone walk in with me.",
+  "The meeting starts for us on the pavement outside.",
   27,
   5,
   "The friends approach a meeting hall."
@@ -1591,9 +1591,9 @@ const YEAR = {
  ],
  "09-22": [
   "Feeling lonely gives me something true to tell a friend.",
-  14,
-  10,
-  "The two chat at a misty window."
+  31,
+  5,
+  "Pip rests both paws on the windowsill as Dot sings in the rain."
  ],
  "09-23": [
   "I can carry a memory without living inside it.",
@@ -1602,16 +1602,16 @@ const YEAR = {
   "Pip and Dot leaf through an album on the beach."
  ],
  "09-24": [
-  "On a hard day, one good thing is plenty for a list.",
+  "I crossed one job off the list by deciding it could go undone.",
   21,
   2,
   "Pip shows Dot a single tick on a list."
  ],
  "09-25": [
   "My mind wants a full review of the day. My pillow has other ideas.",
-  3,
-  7,
-  "The friends sleep beneath a patchwork quilt."
+  32,
+  5,
+  "Pip sleeps under a striped quilt, with Dot in a nest on the bedside table."
  ],
  "09-26": [
   "I keep my meeting times on the fridge, right beside the shopping list.",
@@ -1620,16 +1620,16 @@ const YEAR = {
   "Pip pins a list on the fridge."
  ],
  "09-27": [
-  "I can feel the pull and keep my feet on the sand.",
+  "Cold sand between my toes brings me back from a long way off.",
   13,
   13,
   "Pip buries both feet in the sand."
  ],
  "09-28": [
-  "I’ll deal with tomorrow’s questions when they turn up for work.",
-  26,
-  9,
-  "Pip and Dot nap in an office chair."
+  "A lunch break is a small boundary I can practise every day.",
+  13,
+  1,
+  "The two friends rest in deckchairs on the beach."
  ],
  "09-29": [
   "My reflection and I are getting friendlier.",
@@ -1650,13 +1650,13 @@ const YEAR = {
   "The friends collect conkers under a chestnut tree."
  ],
  "10-02": [
-  "I put my meeting in the diary before the week fills up.",
+  "I’ve put a star beside the date I stopped hiding the bills.",
   17,
   8,
   "The friends draw a star in a diary."
  ],
  "10-03": [
-  "I asked a friend to check in at six. Suddenly six felt possible.",
+  "Knowing a friend would ring gave me something to wait for.",
   7,
   13,
   "Dot sings from the top of a grandfather clock."
@@ -1668,13 +1668,13 @@ const YEAR = {
   "The friends leave heavy boots behind."
  ],
  "10-05": [
-  "An extra cup of tea is well within my qualifications.",
+  "I never knew how much you could say by putting the kettle on.",
   12,
   2,
   "Pip carries tea for two."
  ],
  "10-06": [
-  "I’m getting to know the difference between lonely and bored.",
+  "‘I’m lonely’ and ‘I’m bored’ used to sound exactly alike.",
   14,
   14,
   "Pip and Dot watch the rain from a cabin."
@@ -1686,25 +1686,25 @@ const YEAR = {
   "Pip stops to tie a shoelace."
  ],
  "10-08": [
-  "‘Yes, I’m tempted’ gives a friend something real to work with.",
+  "It helps to know where the tricky bits are before I set out.",
   9,
   13,
   "The friends look at a map beneath a mushroom."
  ],
  "10-09": [
   "Some days staying in recovery takes all the energy I’ve got.",
-  18,
-  5,
-  "Dot fans Pip with a leaf."
+  8,
+  1,
+  "Pip and Dot sit quietly on their cushions beneath the stars."
  ],
  "10-10": [
-  "I’m proud of the promises I keep when nobody’s checking.",
+  "I wrote to the person I was a year ago. It turned into a thank-you letter.",
   23,
   12,
   "Pip seals a letter with a heart."
  ],
  "10-11": [
-  "I can watch a wave without following it out to sea.",
+  "There goes somebody else’s idea of where I ought to be by now.",
   2,
   5,
   "The friends watch a sailboat from the beach."
@@ -1735,9 +1735,9 @@ const YEAR = {
  ],
  "10-16": [
   "A shaky voice works perfectly well on the phone.",
-  7,
-  6,
-  "Dot perches on the telephone receiver."
+  32,
+  1,
+  "Pip talks on the phone at a desk while Dot listens from a stack of books."
  ],
  "10-17": [
   "Payday has a new ritual. I book my Saturday swim.",
@@ -1770,7 +1770,7 @@ const YEAR = {
   "The friends mark their heights on a tree."
  ],
  "10-22": [
-  "A setback can’t take away what you’ve learnt.",
+  "After a setback, the kindest question I heard was ‘What happened?’",
   27,
   1,
   "The friends pick up fallen books."
@@ -1806,7 +1806,7 @@ const YEAR = {
   "The two leave a tally on a tree behind."
  ],
  "10-28": [
-  "The long way home goes past the allotments. I take it on purpose.",
+  "I’ve started learning the names of the people I used to hurry past.",
   22,
   8,
   "Pip and Dot pass an allotment."
@@ -1818,7 +1818,7 @@ const YEAR = {
   "The friends sit on a rock in the sea."
  ],
  "10-30": [
-  "You can be a good friend and still go home on time.",
+  "The person who lights the way sometimes needs a night off.",
   12,
   4,
   "Dot carries a lantern at night."
@@ -1854,7 +1854,7 @@ const YEAR = {
   "Pip writes at a desk under a lamp."
  ],
  "11-05": [
-  "Recovery can happen on a perfectly ordinary Wednesday.",
+  "I hung the sheets out and let the wind do its bit. I’m learning to delegate.",
   26,
   12,
   "The friends hang out bedding."
@@ -1866,7 +1866,7 @@ const YEAR = {
   "Pip and Dot make a plan on a clipboard."
  ],
  "11-07": [
-  "Starting again, I’ve brought a few useful things from the last attempt.",
+  "I’ve started packing a list of local meetings next to my toothbrush.",
   27,
   8,
   "The friends pack a suitcase."
@@ -1884,25 +1884,25 @@ const YEAR = {
   "Dot serves Pip a boiled egg."
  ],
  "11-10": [
-  "An ordinary week in recovery is something I once worked very hard for.",
+  "There’s food in my fridge all the way to payday. That matters to me.",
   22,
   13,
   "Dot rides in the shopping trolley."
  ],
  "11-11": [
-  "You can want something badly and still choose your recovery.",
+  "A good hour is worth building, even if the tide’s on its way in.",
   13,
   7,
   "Dot perches on Pip’s sandcastle."
  ],
  "11-12": [
-  "I used to wonder how I’d fill the time. Now I’m learning Italian.",
+  "We still meet at our favourite Italian. The waiter knows my new order.",
   24,
   14,
   "The two eat spaghetti at a café."
  ],
  "11-13": [
-  "That familiar itch around six o’clock is getting easier to spot.",
+  "That familiar two o’clock itch is getting easier to spot.",
   17,
   11,
   "Dot pops out of a cuckoo clock."
@@ -1962,7 +1962,7 @@ const YEAR = {
   "Pip and Dot ride a tandem bicycle."
  ],
  "11-23": [
-  "It’s enough to tell a friend I need a quieter place to meet.",
+  "I’m learning to sit beside someone in silence without reaching for a book.",
   16,
   10,
   "Pip holds a closed book beside Dot in a deckchair."
@@ -1992,7 +1992,7 @@ const YEAR = {
   "The friends wait for a snail."
  ],
  "11-28": [
-  "My craving says ‘now’. I can answer ‘let’s wait’.",
+  "I know this feeling. I’ve been here before and come out the other side.",
   13,
   12,
   "Pip raises a paw to an incoming wave."
@@ -2010,7 +2010,7 @@ const YEAR = {
   "Pip juggles as Dot ducks."
  ],
  "12-01": [
-  "Help is allowed to arrive before things get desperate.",
+  "When I finally asked for help, somebody was already holding the ladder.",
   7,
   5,
   "Pip holds a ladder up to Dot’s branch."
@@ -2052,7 +2052,7 @@ const YEAR = {
   "The friends plant a sapling."
  ],
  "12-08": [
-  "I’m keeping tonight free for my recovery meeting.",
+  "I marked the dates I might need extra support over the holidays.",
   16,
   3,
   "Pip marks a wall calendar."
@@ -2064,7 +2064,7 @@ const YEAR = {
   "Pip and Dot row together."
  ],
  "12-10": [
-  "Someone brought my favourite tea. I’m still smiling.",
+  "My friend carries a spare teabag. That’s her way of saying ‘stay’.",
   21,
   5,
   "Dot gives Pip a teabag."
@@ -2088,13 +2088,13 @@ const YEAR = {
   "Dot stays with Pip in the rain."
  ],
  "12-14": [
-  "I went dancing sober and stayed for my favourite song.",
+  "Some of the old songs are coming with me into my new life.",
   4,
   2,
   "The friends dance by a record player."
  ],
  "12-15": [
-  "Crying in the kitchen counts as being honest about the weather.",
+  "Halfway through a good cry, I realised I’d stopped apologising for it.",
   14,
   2,
   "Dot catches Pip’s tears in a teacup."
@@ -2106,7 +2106,7 @@ const YEAR = {
   "Pip speaks into a megaphone."
  ],
  "12-17": [
-  "The chair was still there when I came back.",
+  "I’ve given my favourite chair a new job. It’s where I ring my sponsor.",
   27,
   2,
   "Dot waits on the arm of a favourite chair."
@@ -2130,13 +2130,13 @@ const YEAR = {
   "Pip and Dot sit together on a stone wall."
  ],
  "12-21": [
-  "The first time I lost track of time in recovery, I was painting.",
-  4,
-  3,
-  "Pip paints Dot’s portrait."
+  "I lost an afternoon to painting. For once I know exactly where it went.",
+  34,
+  1,
+  "In a beret, Pip shows Dot a painting of the sun over the hills."
  ],
  "12-22": [
-  "You can borrow a little courage from the person who knows the way in.",
+  "Even the smallest person in my corner can make a steep climb easier.",
   1,
   1,
   "Little Dot pulls Pip up a hill with a rope."
@@ -2155,15 +2155,15 @@ const YEAR = {
  ],
  "12-25": [
   "Some days I bring the biscuits. Some days I need the biscuits.",
-  12,
-  13,
-  "The friends share an open tin of biscuits."
+  31,
+  0,
+  "Pip holds a biscuit in both paws while Dot helps herself from a tin decorated with holly."
  ],
  "12-26": [
   "The dishes can soak. I’ve done enough for one evening.",
-  18,
-  1,
-  "The dishes soak while the two take a break."
+  33,
+  0,
+  "Pip watches the dishes soak while Dot perches on the tap."
  ],
  "12-27": [
   "Your name belongs on the list of people you care about.",
@@ -2184,10 +2184,10 @@ const YEAR = {
   "Pip listens to Dot, perched on a stack of books."
  ],
  "12-30": [
-  "There’s courage in going back and saying ‘I left something out.’",
-  9,
-  9,
-  "Pip turns to wave to Dot."
+  "I sent the invitation. For once, I didn’t write the reply in my head.",
+  29,
+  13,
+  "Pip launches a paper plane from a hilltop as Dot looks on."
  ],
  "12-31": [
   "Look how far you’ve come on days you didn’t feel brave.",
