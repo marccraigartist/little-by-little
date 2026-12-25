@@ -31,7 +31,7 @@ function artSource(n){
     const img=new Image();
     img.onload=()=>ok(img);
     img.onerror=()=>{imageCache.delete(n);no(new Error('Image unavailable'))};
-    img.src='ink/'+n+'.webp';
+    img.src='patch/'+n+'.webp';
   }));
   return imageCache.get(n);
 }
@@ -187,7 +187,7 @@ function savedList(){
 }
 $('favourites').onclick=()=>{savedList();openModal('saved')};
 $('keep').onclick=()=>setHeart(key(current));
-$('info').onclick=()=>{display($('friends'),{sheet:2,region:PANELS[2][2],alt:'Pip pours a cup of tea for Dot.'});openModal('aboutUs')};
+$('info').onclick=()=>{display($('friends'),{sheet:25,region:PANELS[25][7],alt:'Patch holds Puddle close in a meadow.'});openModal('aboutUs')};
 $('previous').onclick=()=>shift(-1);
 $('next').onclick=()=>shift(1);
 $('home').onclick=$('today').onclick=()=>render(today());
